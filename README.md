@@ -1,93 +1,70 @@
-<h2 align="left">Hi 👋, I'm Daniel Garcia</h2>
+# Daniel Garcia Anaya
 
-### About Me
+### Backend Developer · Python / Django
 
-<h2 align="left">I'm a Full-Stack Developer.<br>Welcome to my profile! :cat:</h2>
+📍 Colombia · Remote
 
-- 📊 I currently work as a Junior Software Engineer.  
-- 🎓 Studied Software Analysis and Development at **SENA**.  
-- 🇨🇴 Based in **Colombia**.  
-- ⚡ Fun Facts: 🏀 🍨 🍔 🏋️‍♂️ 🏂  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/daniel-garcia-anaya-b72632262/)
+[![Email](https://img.shields.io/badge/Email-ingdanndev%40outlook.com-444444?style=for-the-badge)](mailto:ingdanndev@outlook.com)
 
 ---
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DannG25&hide_title=false&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=radical&locale=en&hide_border=true" height="250" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=DannG25&locale=en&hide_title=true&layout=compact&card_width=320&langs_count=5&theme=radical&hide_border=true" height="250" alt="languages graph" />
-</div>
+## About me
+
+I build backend modules in **Python and Django** for enterprise management systems, ERP and SaaS products: REST APIs, relational data models, real-time features and integrations with other systems and devices.
+
+I also have frontend experience with React and Vue, so I can follow a feature from the database to the screen. I care about readable code, clear documentation and software that is easy to maintain.
+
+> 🇪🇸 **En español:** Desarrollador backend especializado en Python y Django, con experiencia en sistemas empresariales, APIs REST, PostgreSQL, WebSockets e integración de sistemas. También trabajo con React y Vue.
+
+## What I do
+
+- **REST APIs:** Django REST Framework, JWT authentication, CORS and middleware-based access control
+- **Data:** PostgreSQL, relational modeling and the Django ORM
+- **Real time:** WebSockets for live events and dashboards
+- **Systems integration:** connecting applications with external services, serial devices and IP cameras
+- **Automation:** internal processes, integration workflows and basic CI/CD pipelines
+
+## Tech stack
+
+**Backend**<br>
+<img src="https://skillicons.dev/icons?i=python,django,nodejs,express" alt="Python, Django, Node.js, Express" height="40">
+
+**Data**<br>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,sqlite" alt="PostgreSQL, MySQL, Redis, SQLite" height="40">
+
+**Frontend**<br>
+<img src="https://skillicons.dev/icons?i=react,vue,js,ts" alt="React, Vue, JavaScript, TypeScript" height="40">
+
+**Tools**<br>
+<img src="https://skillicons.dev/icons?i=docker,nginx,linux,git" alt="Docker, Nginx, Linux, Git" height="40">
+
+## Experience
+
+**Junior Software Engineer · Enterprise management systems** (2025 – Present)
+- Develop backend modules in Python and Django, with Vue.js interfaces
+- Implement WebSockets to show events in real time
+- Automate internal processes and integration workflows
+- Work in Scrum with Jira and CI/CD pipelines in Bitbucket
+
+**Frontend Developer · ERP software** (2022 – 2023)
+- Built interfaces with React, Material UI and Tailwind CSS
+- Implemented TypeScript APIs and consumed them from React in a modular architecture
+- Ran CI/CD pipelines for test and development environments in Azure DevOps
+
+## Featured project
+
+### [Safe-Cameras](https://github.com/DannG25/Safe-Cameras/tree/camera_list_v01) · in development
+
+Web system for managing and monitoring IP security cameras. Its backend is a Django REST Framework API with JWT authentication and RTSP / MJPEG streaming through OpenCV; the frontend is built with React and Material UI.
+
+`Python` `Django` `DRF` `JWT` `OpenCV` `React`
+
+## Education
+
+- **Software Engineering**, Universidad Iberoamericana, Colombia (2025 – Present)
+- **Software Analysis and Development**, SENA
 
 ---
 
-### Languages
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="JavaScript" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="TypeScript" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="React" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="HTML5" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="CSS3" />
-  <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="40" alt="Vue.js" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="Python" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="C++" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" alt="PHP" />
-</div>
-
----
-
-### Frameworks & Tools
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="Bootstrap" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg" height="40" alt=".NET" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="MySQL" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original-wordmark.svg" height="40" alt="SQLite" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=django" height="40" alt="Django" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="Node.js" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=redux" height="40" alt="Redux" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vite" height="40" alt="Vite" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="Figma" />
-</div>
-
----
-
-<img src="https://raw.githubusercontent.com/DannG25/DannG25/output/snake.svg" alt="Snake animation" />
-
----
-
-### Connect with Me ☕  
-
-<img align="right" height="150" src="https://i.imgflip.com/65efzo.gif" />
-
-<div align="left">
-  <a href="https://www.youtube.com/channel/UCXXXXXX" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=YouTube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="YouTube" />
-  </a>
-  <a href="https://www.instagram.com/yourprofile" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Instagram" />
-  </a>
-  <a href="mailto:danielga252009@gmail.com">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Gmail" />
-  </a>
-  <a href="https://linkedin.com/in/daniel-garcia-anaya-b72632262/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="LinkedIn" />
-  </a>
-  <a href="mailto:dante_2503@outlook.com">
-    <img src="https://img.shields.io/static/v1?message=Outlook&logo=microsoft-outlook&label=&color=0078D4&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Outlook" />
-  </a>
-</div>
+Open to connecting with developers and teams working with Python and Django: [LinkedIn](https://linkedin.com/in/daniel-garcia-anaya-b72632262/) · [Email](mailto:ingdanndev@outlook.com)
